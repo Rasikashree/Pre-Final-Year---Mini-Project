@@ -1,0 +1,14 @@
+.env
+node_modules/
+dist/
+build/
+*.pyc
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+*.sqlite
+*.db
+.vscode/
+.idea/
