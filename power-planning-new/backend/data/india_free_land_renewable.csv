@@ -1,0 +1,35 @@
+state,district,area_type,latitude,longitude,land_area_sq_km,free_land_sq_km,land_use_type,soil_type,elevation_m,solar_potential_gwh_year,wind_potential_mw,grid_distance_km,water_availability,environmental_constraints,suitability_score
+Rajasthan,Jaisalmer,Rural,26.9157,70.9083,5100,3800,Barren/Desert,Sandy,230,12500,4500,85,Low,Low,0.92
+Rajasthan,Bikaner,Rural,28.0229,73.3119,4200,3100,Barren/Desert,Sandy,220,11200,3800,95,Low,Low,0.88
+Rajasthan,Barmer,Rural,25.7522,71.3967,4800,3500,Barren/Desert,Sandy,195,11800,4200,105,Low,Low,0.90
+Gujarat,Kutch,Rural,23.7337,69.8597,6500,4200,Barren/Salt,Sandy-Saline,55,13500,5200,110,Medium,Medium,0.85
+Gujarat,Patan,Rural,23.8501,72.1211,3200,2400,Fallow,Sandy-Loam,65,9800,3200,75,Medium,Low,0.87
+Gujarat,Banaskantha,Semi-Urban,24.1719,72.4385,2800,1900,Fallow,Loam,145,8500,2800,65,Medium,Low,0.84
+Tamil Nadu,Ramanathapuram,Rural,9.3639,78.8370,2900,2100,Coastal/Fallow,Sandy,12,7200,3500,55,High,Medium,0.81
+Tamil Nadu,Tuticorin,Semi-Urban,8.8053,78.1350,2500,1800,Coastal/Fallow,Sandy-Loam,8,6800,3200,48,High,Medium,0.79
+Karnataka,Bellary,Rural,15.1394,76.9214,3800,2600,Fallow/Rocky,Red-Laterite,450,9500,2100,92,Low,Low,0.83
+Karnataka,Chitradurga,Rural,14.2226,76.3980,3500,2400,Fallow/Rocky,Red,690,8900,1900,88,Low,Low,0.82
+Andhra Pradesh,Anantapur,Rural,14.6819,77.6006,4200,3000,Fallow/Rocky,Red,340,10200,2400,78,Low,Low,0.85
+Andhra Pradesh,Kurnool,Rural,15.8281,78.0373,3900,2700,Fallow/Rocky,Red-Black,280,9600,2200,82,Low,Low,0.83
+Maharashtra,Osmanabad,Rural,18.1760,76.0400,2800,1950,Fallow,Black,650,7800,1800,70,Low,Low,0.80
+Maharashtra,Beed,Rural,18.9894,75.7530,3100,2100,Fallow,Black,560,8200,1900,75,Low,Low,0.81
+Madhya Pradesh,Sheopur,Rural,25.6676,76.6970,2600,1850,Fallow,Black-Loam,280,7500,1600,95,Low,Low,0.78
+Madhya Pradesh,Morena,Rural,26.4951,78.0007,2400,1700,Fallow,Alluvial,175,7000,1500,90,Medium,Low,0.77
+Haryana,Mahendragarh,Rural,28.2830,76.1470,1900,1350,Fallow,Sandy-Loam,220,6200,2100,55,Low,Low,0.79
+Haryana,Bhiwani,Semi-Urban,28.7930,76.1395,2100,1500,Fallow,Sandy-Loam,210,6800,2300,60,Low,Low,0.80
+Uttar Pradesh,Lalitpur,Rural,24.6916,78.4131,2200,1550,Fallow/Rocky,Red,385,6500,1400,110,Low,Low,0.76
+Uttar Pradesh,Jhansi,Semi-Urban,25.4484,78.5685,1950,1380,Fallow,Red-Loam,285,5900,1350,105,Low,Low,0.75
+Telangana,Nalgonda,Rural,17.0515,79.2678,2800,1950,Fallow,Red-Black,420,7800,1700,68,Low,Low,0.79
+Telangana,Mahbubnagar,Rural,16.7488,77.9848,3200,2250,Fallow,Red,480,8500,1850,72,Low,Low,0.81
+West Bengal,Purulia,Rural,23.3321,86.3640,2400,1680,Fallow/Forest,Red-Laterite,320,6200,1200,98,Medium,High,0.68
+Jharkhand,Pakur,Rural,24.6340,87.8510,1850,1300,Fallow,Red,145,5500,1100,115,Medium,Medium,0.70
+Odisha,Mayurbhanj,Rural,21.9287,86.7350,3200,2240,Forest/Fallow,Red-Laterite,280,7200,1350,125,Medium,High,0.69
+Odisha,Kalahandi,Rural,19.9104,83.1664,2900,2030,Fallow,Red-Laterite,210,6800,1250,118,Medium,Medium,0.71
+Bihar,Kaimur,Rural,25.0361,83.6122,1650,1155,Fallow,Alluvial-Red,95,5200,980,135,Medium,Medium,0.67
+Bihar,Rohtas,Rural,24.9578,83.9937,1580,1100,Fallow,Alluvial,105,5000,950,130,Medium,Medium,0.66
+Chhattisgarh,Dantewada,Rural,18.8933,81.3498,2200,1540,Forest/Fallow,Red-Laterite,580,5800,1050,145,Medium,High,0.64
+Chhattisgarh,Bastar,Rural,19.0764,81.9544,2400,1680,Forest/Fallow,Red-Laterite,550,6100,1100,142,Medium,High,0.65
+Punjab,Mansa,Rural,29.9988,75.3936,1350,945,Agricultural/Fallow,Alluvial,215,4800,1650,48,High,Low,0.75
+Punjab,Sangrur,Semi-Urban,30.2450,75.8417,1480,1035,Agricultural/Fallow,Alluvial,235,5100,1700,52,High,Low,0.76
+Uttarakhand,Tehri,Rural,30.3901,78.4804,1850,1295,Hilly/Fallow,Mountain,1750,4200,850,165,High,High,0.58
+Himachal Pradesh,Lahaul-Spiti,Rural,32.5636,77.6347,3200,2240,Barren/Mountain,Rocky,3850,5500,1250,195,Low,High,0.52
